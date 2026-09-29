@@ -38,22 +38,21 @@ enableRobotsTXT = true
   # ✅ 검색(검색 버튼 + 인덱스 생성)
   ShowSearch = true
 
+  # GoatCounter 사이트 코드를 넣으면 방문 통계 수집이 활성화됩니다.
+  goatcounterCode = ""
+
   [params.homeHero]
-    title = "Microwave Sensing and Imaging"
-    intro = "Top Down studying"
-    primaryButtonText = "Browse Projects"
-    primaryButtonURL = "/projects/"
-    secondaryButtonText = "Read Papers"
-    secondaryButtonURL = "/papers/"
+    title = "습작(習作)"
+    intro = "먼지같은 디테일로 다름을 만드는 공간"
 
   [params.sidebarProfile]
-    name = "Hyul"
+    name = "hyul"
     
     location = "Gwangju, GIST"
     email = "donghyul@gm.gist.com"
     summary = "Interested in AI, inverse problems, computational electromagnetics, and learning in public."
     focusTitle = "Current Focus"
-    focusItems = ["AI(PINN)", "electromagnetics", "Julia", "DSP"]
+    focusItems = ["AI", "electromagnetics", "DSP"]
 
   [params.giscus]
     repo = "Hyul48/hyul-blog"
